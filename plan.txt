@@ -1,0 +1,31 @@
+Ik wil een streamlit applicatie die CSVs kan analyseren. 
+
+In de CSV staat een categorie-kolom, en een response-kolom. Ik wil met behulp van de OpenAI-API de categorieën samenvatten.
+
+De Streamlit moet zodra ik een CSV upload aan de gebruiker vragen welke kolom uit de CSV de categorieën bevat, en welke de responses.
+
+Bij de categorieën moet Streamlit vragen om de categorieën die geanalyseerd moeten worden te selecteren, standaard staan alle categorieen aangevinkt.
+
+Als de gebruiker vervolgens op analyseren drukt. Dan moet er per categorie een samenvatting worden gemaakt. 
+
+De responses die horen bij een categorie moeten met een goede prompt per categorie ter samenvatting naar de OpenAI API gestuurd worden. 
+
+Ik wil het model GPT-5-nano gebruiken voor het samenvatten. 
+
+We krijgen dus voor elke geselecteerde categorie een API-call naar OpenAI
+
+Ik wil de gebruiker de optie geven om nog custom instructions mee te geven die
+
+Als de Custom instructions worden aangevinkt, dan zorg je dat er bij elke api-call de custom instructions worden toegevoegd aan de prompt naar OpenAI
+
+De output moet in Streamlit de zichtbare samenvattingen zijn met een snelle copy-knop, maar ook een docx-download optie om alle samenvattingen in één keer gebundeld te downloaden.
+
+Bij de samenvatting laat je zien hoeveel responses hiervoor zijn gebruikt, oftewel hoe groot de categorie was. Zowel in de Streamlit UI als in de Docx-download
+
+Je laat ook een algemene donut chart + frequentietabel zien met de verdeling van alle categorieën.  
+
+Gebruik Plotly voor de grafieken
+
+De OpenAI-key hoeft niet beveiligd te worden, ik werk in een beveiligde Snowflake-omgeving. 
+
+Houd ook voor de code rekening dat we in Snowflake werken
